@@ -1,7 +1,6 @@
 /* файл app/notes/page.module.css : */
 
-
-   .app {
+.app {
   width: 90%;
   max-width: 1280px;
   margin: 0px auto;
@@ -50,7 +49,9 @@
   background-color: #0b5ed7;
 }
 
-.loading, .error, .empty {
+.loading,
+.error,
+.empty {
   text-align: center;
   padding: 40px;
   font-size: 18px;
@@ -91,11 +92,11 @@
   .layout {
     flex-direction: column;
   }
-  
+
   .sidebar {
     width: 100%;
   }
-  
+
   .toolbar {
     flex-direction: column;
     align-items: stretch;
