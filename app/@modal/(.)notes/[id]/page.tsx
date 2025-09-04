@@ -1,4 +1,4 @@
-// app/@modal/(.)notes/[id]/page.tsx - ВИПРАВЛЕНА ВЕРСІЯ
+// app/@modal/(.)notes/[id]/page.tsx 
 
 
 import { QueryClient, dehydrate } from "@tanstack/react-query";
